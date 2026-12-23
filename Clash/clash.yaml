@@ -499,6 +499,7 @@ rules:
   - RULE-SET,Hijacking,🛑 广告拦截
   # ---- 12. 兜底 ----
   - DOMAIN-KEYWORD,github,🚀 节点选择
+  - DOMAIN-SUFFIX,yfsj.cc,🚀 节点选择
   - GEOIP,CN,🇨🇳 国内直连
   - GEOIP,US,🚀 节点选择
   - RULE-SET,Global,🐟 兜底
