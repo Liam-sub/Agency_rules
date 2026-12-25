@@ -503,5 +503,14 @@ rules:
   - DOMAIN-KEYWORD,yfsj,🚀 节点选择
   - GEOIP,CN,🇨🇳 国内直连
   - GEOIP,US,🚀 节点选择
+  - GEOIP,TW,🚀 节点选择
+  - GEOIP,DE,🚀 节点选择
+  - GEOIP,GB,🚀 节点选择
+  - GEOIP,JP,🚀 节点选择
+  - GEOIP,SG,🚀 节点选择
+  - GEOIP,KR,🚀 节点选择
+  - GEOIP,HK,🚀 节点选择
+  - GEOIP,CA,🚀 节点选择
+  - GEOIP,IE,🚀 节点选择
   - RULE-SET,Global,🐟 兜底
   - MATCH,🐟 兜底
